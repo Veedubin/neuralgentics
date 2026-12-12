@@ -1,9 +1,9 @@
 {
-  "version": "2026-12-11",
-  "generated_at": "2026-12-11T22:39:03Z",
+  "version": "2026-12-12",
+  "generated_at": "2026-12-12T21:15:09Z",
   "benchmarks": {
     "bfcl": {
-      "fetched_at": "2026-12-11T22:37:13Z",
+      "fetched_at": "2026-12-12T21:13:18Z",
       "stale": false,
       "source_url": "https://gorilla.cs.berkeley.edu/leaderboard.html",
       "top_models": [
@@ -121,7 +121,7 @@
       "top_models": []
     },
     "live_code_bench": {
-      "fetched_at": "2026-12-11T22:37:34Z",
+      "fetched_at": "2026-12-12T21:13:39Z",
       "stale": false,
       "source_url": "https://livecodebench-leaderboard.static.hf.space/index.html",
       "top_models": [
