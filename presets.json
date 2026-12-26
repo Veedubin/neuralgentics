@@ -1,9 +1,9 @@
 {
-  "version": "2026-12-25",
-  "generated_at": "2026-12-25T12:49:29Z",
+  "version": "2026-12-26",
+  "generated_at": "2026-12-26T12:06:39Z",
   "benchmarks": {
     "bfcl": {
-      "fetched_at": "2026-12-25T12:47:50Z",
+      "fetched_at": "2026-12-26T12:04:59Z",
       "stale": false,
       "source_url": "https://gorilla.cs.berkeley.edu/leaderboard.html",
       "top_models": [
@@ -115,13 +115,59 @@
       ]
     },
     "swe_bench": {
-      "fetched_at": null,
-      "stale": true,
+      "fetched_at": "2026-12-26T12:05:07Z",
+      "stale": false,
       "source_url": "https://www.swebench.com/",
-      "top_models": []
+      "top_models": [
+        {
+          "model": "claude-opus-4.5",
+          "raw_name": "Claude 4.5 Opus",
+          "score": 79.2
+        },
+        {
+          "model": "claude-sonnet-4",
+          "raw_name": "Claude Sonnet 4",
+          "score": 74.8
+        },
+        {
+          "model": "claude-sonnet-4.5",
+          "raw_name": "Claude 4.5 Sonnet",
+          "score": 74.8
+        },
+        {
+          "model": "gpt-5.2",
+          "raw_name": "GPT 5.2 Codex",
+          "score": 72.8
+        },
+        {
+          "model": "glm-4.6",
+          "raw_name": "GLM-4.6",
+          "score": 68.2
+        },
+        {
+          "model": "o4-mini",
+          "raw_name": "o4-mini",
+          "score": 64.6
+        },
+        {
+          "model": "o3",
+          "raw_name": "o3",
+          "score": 58.4
+        },
+        {
+          "model": "gpt-5-mini",
+          "raw_name": "GPT 5 mini",
+          "score": 56.2
+        },
+        {
+          "model": "gemini-2.5-pro",
+          "raw_name": "Gemini 2.5 Pro",
+          "score": 53.6
+        }
+      ]
     },
     "live_code_bench": {
-      "fetched_at": "2026-12-25T12:48:11Z",
+      "fetched_at": "2026-12-26T12:05:21Z",
       "stale": false,
       "source_url": "https://livecodebench-leaderboard.static.hf.space/index.html",
       "top_models": [
@@ -254,19 +300,19 @@
         "fallback": false
       },
       "architect": {
-        "model": "gpt-4o",
-        "provider_model_id": "openai/gpt-4o",
-        "score": 18.24,
+        "model": "claude-opus-4.5",
+        "provider_model_id": "anthropic/claude-opus-4.5",
+        "score": 47.52,
         "benchmark": "swe_bench",
-        "rank": 0,
+        "rank": 1,
         "fallback": false
       },
       "coder": {
-        "model": "gpt-4o",
-        "provider_model_id": "openai/gpt-4o",
-        "score": 18.24,
+        "model": "claude-opus-4.5",
+        "provider_model_id": "anthropic/claude-opus-4.5",
+        "score": 47.52,
         "benchmark": "swe_bench",
-        "rank": 0,
+        "rank": 1,
         "fallback": false
       },
       "explorer": {
@@ -278,20 +324,20 @@
         "fallback": true
       },
       "tester": {
-        "model": "gpt-4o",
-        "provider_model_id": "openai/gpt-4o",
-        "score": 18.24,
+        "model": "claude-opus-4.5",
+        "provider_model_id": "anthropic/claude-opus-4.5",
+        "score": 47.52,
         "benchmark": "swe_bench",
-        "rank": 0,
+        "rank": 1,
         "fallback": false
       },
       "reviewer": {
-        "model": "deepseek-v4-pro",
-        "provider_model_id": "deepseek/deepseek-v4-pro",
-        "score": 0.0,
+        "model": "claude-opus-4.5",
+        "provider_model_id": "anthropic/claude-opus-4.5",
+        "score": 47.52,
         "benchmark": "swe_bench",
-        "rank": 0,
-        "fallback": true
+        "rank": 1,
+        "fallback": false
       },
       "linter": {
         "model": null,
@@ -334,11 +380,11 @@
         "fallback": true
       },
       "agent-builder": {
-        "model": "gpt-4o",
-        "provider_model_id": "openai/gpt-4o",
-        "score": 18.24,
+        "model": "claude-opus-4.5",
+        "provider_model_id": "anthropic/claude-opus-4.5",
+        "score": 47.52,
         "benchmark": "swe_bench",
-        "rank": 0,
+        "rank": 1,
         "fallback": false
       }
     },
