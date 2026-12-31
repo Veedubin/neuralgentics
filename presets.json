@@ -1,9 +1,9 @@
 {
-  "version": "2026-12-30",
-  "generated_at": "2026-12-30T13:22:48Z",
+  "version": "2026-12-31",
+  "generated_at": "2026-12-31T13:40:13Z",
   "benchmarks": {
     "bfcl": {
-      "fetched_at": "2026-12-30T13:21:09Z",
+      "fetched_at": "2026-12-31T13:38:23Z",
       "stale": false,
       "source_url": "https://gorilla.cs.berkeley.edu/leaderboard.html",
       "top_models": [
@@ -115,10 +115,15 @@
       ]
     },
     "swe_bench": {
-      "fetched_at": "2026-12-30T13:21:16Z",
+      "fetched_at": "2026-12-31T13:38:30Z",
       "stale": false,
       "source_url": "https://www.swebench.com/",
       "top_models": [
+        {
+          "model": "claude-sonnet-4.5",
+          "raw_name": "Claude 4.5 Sonnet",
+          "score": 0.0
+        },
         {
           "model": "claude-opus-4.5",
           "raw_name": "Claude 4.5 Opus",
@@ -127,11 +132,6 @@
         {
           "model": "claude-sonnet-4",
           "raw_name": "Claude Sonnet 4",
-          "score": 0.0
-        },
-        {
-          "model": "claude-sonnet-4.5",
-          "raw_name": "Claude 4.5 Sonnet",
           "score": 0.0
         },
         {
@@ -167,7 +167,7 @@
       ]
     },
     "live_code_bench": {
-      "fetched_at": "2026-12-30T13:21:30Z",
+      "fetched_at": "2026-12-31T13:38:44Z",
       "stale": false,
       "source_url": "https://livecodebench-leaderboard.static.hf.space/index.html",
       "top_models": [
